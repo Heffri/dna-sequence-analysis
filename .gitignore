@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+.env
+venv/
+.venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Large sequence files (use Git LFS if needed)
+data/sequences/*.fa
+
+# Results
+results/*.png
+results/*.csv
+
+# OS
+.DS_Store
+Thumbs.db
